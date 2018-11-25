@@ -13,4 +13,4 @@ Libraries required to be added to Arduino environment.
 
    - AsyncTCP: https://github.com/me-no-dev/AsyncTCP
 
-   - WebSockets https://github.com/ThomasBarth/WebSockets-on-the-ESP32
+   - WebSockets: https://github.com/Links2004/arduinoWebSockets
