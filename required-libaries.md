@@ -9,4 +9,4 @@ Libraries required to be added to Arduino environment.
 
    - DallasTemperature: https://github.com/milesburton/Arduino-Temperature-Control-Library
 
-   - ESPAsyncWebServer: https://github.com/me-no-dev/ESPAsyncWebServer
+   - ESPAsyncWebServer: https://github.com/me-no-dev/ESPAsyncWebServer, which also requires AsyncTCP: https://github.com/me-no-dev/AsyncTCP
