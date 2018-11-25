@@ -8,3 +8,5 @@ Libraries required to be added to Arduino environment.
    - OneWire: https://github.com/stickbreaker/OneWire (for ESP32)
 
    - DallasTemperature: https://github.com/milesburton/Arduino-Temperature-Control-Library
+
+   - ESPAsyncWebServer: https://github.com/me-no-dev/ESPAsyncWebServer
