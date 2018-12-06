@@ -14,3 +14,5 @@ Libraries required to be added to Arduino environment.
    - AsyncTCP: https://github.com/me-no-dev/AsyncTCP
 
    - WebSockets: https://github.com/Links2004/arduinoWebSockets
+
+   - RTClib: https://github.com/adafruit/RTClib
