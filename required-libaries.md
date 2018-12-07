@@ -16,3 +16,5 @@ Libraries required to be added to Arduino environment.
    - WebSockets: https://github.com/Links2004/arduinoWebSockets
 
    - RTClib: https://github.com/adafruit/RTClib
+
+   - Adafruit_GFX: https://github.com/adafruit/Adafruit-GFX-Library
