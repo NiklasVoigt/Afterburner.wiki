@@ -12,6 +12,7 @@ Libraries required to be added to Arduino environment.
    - ESPAsyncWebServer: https://github.com/me-no-dev/ESPAsyncWebServer
 
    - AsyncTCP: https://github.com/me-no-dev/AsyncTCP
+** If using ESP32-1.0.1-RC1, you must use https://github.com/me-no-dev/AsyncTCP/tree/idf-update **
 
    - WebSockets: https://github.com/Links2004/arduinoWebSockets
 
