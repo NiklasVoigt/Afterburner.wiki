@@ -10,10 +10,11 @@
 | FanRPM | integer | |
 | GlowCurrent | float | 10mA resolution |
 | GlowVoltage | float | 0.1V resolution |
+| PumpActual | float | 0.1Hz resolution |
+| PumpFixed | float | 0.1Hz resolution |
 | PumpPrime | boolean | true/false |
 | PumpMax | float | 0.1Hz resolution |
 | PumpMin | float | 0.1Hz resolution |
-| PumpSpeed | float | 0.1Hz resolution |
 | RunState | integer | 0,1,2,3,4,5,6,7,8 |
 | SystemVoltage | float | 0.1V resolution |
 | Thermostat | boolean | true/false |
