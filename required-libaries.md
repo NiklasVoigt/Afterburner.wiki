@@ -16,13 +16,14 @@ https://dl.espressif.com/dl/package_esp32_dev_index.json (V1.0.1-RC1)
    - ESPAsyncWebServer: https://github.com/me-no-dev/ESPAsyncWebServer
 
    - AsyncTCP: https://github.com/me-no-dev/AsyncTCP<BR>
-**If using ESP32-1.0.1-RC1, you must use https://github.com/me-no-dev/AsyncTCP/tree/idf-update**
+> If using ESP32-1.0.1-RC1, you must use [the idf-update branch](https://github.com/me-no-dev/AsyncTCP/tree/idf-update) 
 
    - WebSockets: https://github.com/Links2004/arduinoWebSockets
 
    - RTClib: https://github.com/adafruit/RTClib
 
-   - ArduinoJSON: https://github.com/bblanchon/ArduinoJson
+   - ArduinoJSON: https://github.com/bblanchon
+/ArduinoJson
 
-
-   - Adafruit_GFX: https://github.com/adafruit/Adafruit-GFX-Library
+   - Adafruit_GFX: https://github.com/adafruit/Adafrui
+t-GFX-Library
