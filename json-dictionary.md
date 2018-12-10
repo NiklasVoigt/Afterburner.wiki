@@ -18,6 +18,7 @@
 | RunState | integer | 0,1,2,3,4,5,6,7,8 |
 | SystemVoltage | float | 0.1V resolution |
 | Thermostat | boolean | true/false |
+| Time | string | HH:MM:SS |
 | Timer1Start | string | HH:MM |
 | Timer1Stop | string | HH:MM |
 | Timer1Days | string | Mon,Tue,Wed,Thu,Fri,Sat,Sun,Next |
@@ -26,4 +27,3 @@
 | Timer2Stop | string | HH:MM |
 | Timer2Days | string | Mon,Tue,Wed,Thu,Fri,Sat,Sun,Next |
 | Timer2Repeat | boolean | true/false |
-| Time | string | HH:MM:SS |
