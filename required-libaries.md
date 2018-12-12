@@ -7,6 +7,8 @@ https://dl.espressif.com/dl/package_esp32_dev_index.json (V1.0.1-RC1)
 
    - WifiManager :  The one from stock library manager didn't work with esp32, try [https://github.com/tzapu/WiFiManager/tree/development](https://github.com/tzapu/WiFiManager/tree/development)
 
+   - TelnetSpy : https://github.com/yasheena/telnetspy
+
    - OneWire: [https://github.com/stickbreaker/OneWire](https://github.com/stickbreaker/OneWire) (for ESP32)
 
    - DallasTemperature: [https://github.com/milesburton/Arduino-Temperature-Control-Library](https://github.com/milesburton/Arduino-Temperature-Control-Library)
