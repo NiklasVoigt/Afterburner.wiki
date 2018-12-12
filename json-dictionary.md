@@ -19,6 +19,7 @@
 | SystemVoltage | float | 0.1V resolution |
 | Thermostat | boolean | true/false |
 | Time | string | HH:MM:SS |
+| TimeUnix | long | secs since Jan 1 1970 |
 | Timer1Days | string | Mon,Tue,Wed,Thu,Fri,Sat,Sun,Next |
 | Timer1Repeat | boolean | true/false |
 | Timer1Start | string | HH:MM |
