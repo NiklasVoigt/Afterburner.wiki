@@ -16,7 +16,7 @@ https://dl.espressif.com/dl/package_esp32_dev_index.json (V1.0.1-RC1)
    - ESPAsyncWebServer: https://github.com/me-no-dev/ESPAsyncWebServer
 
    - AsyncTCP: https://github.com/me-no-dev/AsyncTCP
-> If using ESP32-1.0.1-RC1, you must use [the idf-update branch](https://github.com/me-no-dev/AsyncTCP/tree/idf-update) 
+> If using ESP32-1.0.1-RC1, you must use [the idf-update branch](https://github.com/me-no-dev/AsyncTCP/tree/idf-update) AsyncTCP
 
    - WebSockets: https://github.com/Links2004/arduinoWebSockets
 
