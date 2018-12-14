@@ -17,7 +17,9 @@
 | SystemVoltage | float | 0.1V resolution |
 | TempBody | integer | 1degC resolution |
 | TempCurrent | float | typ 0.1degC temperature |
-| TempDesired | float | 8 - 35, 1degC resolution |
+| TempDesired | integer| 8 - 35, 1degC resolution |
+| TempMax | integer | typ 35 |
+| TempMin | integer | typ 8 |
 | Thermostat | int | 0,1 |
 | Time | string | HH:MM:SS |
 | TimeUnix | long | secs since Jan 1 1970 |
