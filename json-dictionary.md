@@ -1,9 +1,6 @@
 | Name | Value Type | Typical Values |
 | ------ | ------ | ------ |
-| BodyTemp | integer | 1degC resolution |
-| CurrentTemp| float | typ 0.1degC temperature |
 | Date | string | dd/mm/yyyy |
-| DesiredTemp| integer | 8 - 35, 1degC resolution |
 | ErrorState | integer | 0,1,2,3,4,5,6,7,8,9,10,11 |
 | FanMax | float | RPM |
 | FanMin | float | RPM |
@@ -18,6 +15,9 @@
 | Refresh | int | 1 |
 | RunState | integer | 0,1,2,3,4,5,6,7,8 |
 | SystemVoltage | float | 0.1V resolution |
+| TempBody | integer | 1degC resolution |
+| TempCurrent | float | typ 0.1degC temperature |
+| TempDesired | float | 8 - 35, 1degC resolution |
 | Thermostat | int | 0,1 |
 | Time | string | HH:MM:SS |
 | TimeUnix | long | secs since Jan 1 1970 |
