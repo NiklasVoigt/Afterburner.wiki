@@ -1,34 +1,34 @@
-| Name | Value Type | Typical Values |
+| Name | Value Type | Typical Values | Direction | Require NVsave |
 | ------ | ------ | ------ |
-| Date | string | dd/mm/yyyy |
-| DateTime | string | dd/mm/yyyy HH:mm:ss |
-| ErrorState | integer | 0,1,2,3,4,5,6,7,8,9,10,11 |
-| FanMax | float | RPM |
-| FanMin | float | RPM |
-| FanRPM | integer | |
-| GlowCurrent | float | 10mA resolution |
-| GlowVoltage | float | 0.1V resolution |
-| NVsave | int | must be 8861 |
-| PumpActual | float | 0.1Hz resolution |
-| PumpFixed | float | 0.1Hz resolution |
-| PumpPrime | int | 0,1 |
-| PumpMax | float | 0.1Hz resolution |
+| Date | string | dd/mm/yyyy | To ESP | no |
+| DateTime | string | dd/mm/yyyy HH:mm:ss | To ESP | no |
+| ErrorState | integer | 0,1,2,3,4,5,6,7,8,9,10,11 | From ESP | n/a |
+| FanMax | float | RPM | To/From ESP | YES |
+| FanMin | float | RPM | To/From ESP | YES |
+| FanRPM | integer | RPM | From ESP | n/a |
+| GlowCurrent | float | 10mA resolution | From ESP | n/a |
+| GlowVoltage | float | 0.1V resolution | From ESP | n/a |
+| NVsave | int | must be 8861 | To ESP | n/a |
+| PumpActual | float | 0.1Hz resolution | From ESP | n/a |
+| PumpFixed | float | 0.1Hz resolution | From ESP | n/a |
+| PumpPrime | int | 0,1 | To ESP | no |
+| PumpMax | float | 0.1Hz resolution | 
 | PumpMin | float | 0.1Hz resolution |
-| Refresh | int | 1 |
+| Refresh | int | 1 | To ESP | no |
 | RunState | integer | 0,1,2,3,4,5,6,7,8 |
-| SystemVoltage | float | 0.1V resolution |
-| TempBody | integer | 1degC resolution |
-| TempCurrent | float | typ 0.1degC temperature |
+| SystemVoltage | float | 0.1V resolution | From ESP | n/a |
+| TempBody | integer | 1degC resolution | From ESP | n/a |
+| TempCurrent | float | typ 0.1degC temperature | From ESP | n/a |
 | TempDesired | integer| 8 - 35, 1degC resolution |
-| TempMax | integer | typ 35 |
-| TempMin | integer | typ 8 |
-| Thermostat | int | 0,1 |
-| Time | string | HH:mm:ss |
-| Timer1Days | string | Mon,Tue,Wed,Thu,Fri,Sat,Sun,Next |
-| Timer1Repeat | integer| 0,1 |
-| Timer1Start | string | HH:MM |
-| Timer1Stop | string | HH:MM |
-| Timer2Days | string | Mon,Tue,Wed,Thu,Fri,Sat,Sun,Next |
-| Timer2Repeat | int | 0,1 |
-| Timer2Start | string | HH:MM |
-| Timer2Stop | string | HH:MM |
+| TempMax | integer | typ 35 | From ESP | n/a |
+| TempMin | integer | typ 8 | From ESP | n/a |
+| Thermostat | int | 0,1 | To/From ESP | YES |
+| Time | string | HH:mm:ss | To ESP | no |
+| Timer1Days | string | Mon,Tue,Wed,Thu,Fri,Sat,Sun,Next | To/From ESP | YES |
+| Timer1Repeat | integer| 0,1 | To/From ESP | YES |
+| Timer1Start | string | HH:MM | To/From ESP | YES |
+| Timer1Stop | string | HH:MM | To/From ESP | YES |
+| Timer2Days | string | Mon,Tue,Wed,Thu,Fri,Sat,Sun,Next | To/From ESP | YES |
+| Timer2Repeat | int | 0,1 | To/From ESP | YES |
+| Timer2Start | string | HH:MM | To/From ESP | YES |
+| Timer2Stop | string | HH:MM | To/From ESP | YES |
