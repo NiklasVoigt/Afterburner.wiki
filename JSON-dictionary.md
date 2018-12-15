@@ -3,6 +3,7 @@
 | Date | string | dd/mm/yyyy | To ESP | no |
 | DateTime | string | dd/mm/yyyy HH:mm:ss | To ESP | no |
 | ErrorState | integer | 0,1,2,3,4,5,6,7,8,9,10,11 | From ESP | n/a |
+| ErrorString | string | "verbose description" | From ESP | n/a |
 | FanMax | float | RPM | To/From ESP | **YES** |
 | FanMin | float | RPM | To/From ESP | **YES** |
 | FanRPM | integer | RPM | From ESP | n/a |
@@ -16,6 +17,7 @@
 | PumpMin | float | 0.1Hz resolution | To/From ESP | **YES** |
 | Refresh | int | 1 | To ESP | no |
 | RunState | integer | 0,1,2,3,4,5,6,7,8 | To/From ESP | no |
+| RunString | string | "verbose description" | From ESP | n/a |
 | SystemVoltage | float | 0.1V resolution | From ESP | n/a |
 | TempBody | integer | 1degC resolution | From ESP | n/a |
 | TempCurrent | float | typ 0.1degC temperature | From ESP | n/a |
