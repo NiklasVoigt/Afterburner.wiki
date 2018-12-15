@@ -1,5 +1,5 @@
 | Name | Value Type | Typical Values | Direction | Require NVsave |
-| ------ | ------ | ------ |
+| ------ | ------ | ------ | ------ | ------ |
 | Date | string | dd/mm/yyyy | To ESP | no |
 | DateTime | string | dd/mm/yyyy HH:mm:ss | To ESP | no |
 | ErrorState | integer | 0,1,2,3,4,5,6,7,8,9,10,11 | From ESP | n/a |
@@ -12,14 +12,14 @@
 | PumpActual | float | 0.1Hz resolution | From ESP | n/a |
 | PumpFixed | float | 0.1Hz resolution | From ESP | n/a |
 | PumpPrime | int | 0,1 | To ESP | no |
-| PumpMax | float | 0.1Hz resolution | 
-| PumpMin | float | 0.1Hz resolution |
+| PumpMax | float | 0.1Hz resolution | To/From ESP | YES |
+| PumpMin | float | 0.1Hz resolution | To/From ESP | YES |
 | Refresh | int | 1 | To ESP | no |
-| RunState | integer | 0,1,2,3,4,5,6,7,8 |
+| RunState | integer | 0,1,2,3,4,5,6,7,8 | To/From ESP | no |
 | SystemVoltage | float | 0.1V resolution | From ESP | n/a |
 | TempBody | integer | 1degC resolution | From ESP | n/a |
 | TempCurrent | float | typ 0.1degC temperature | From ESP | n/a |
-| TempDesired | integer| 8 - 35, 1degC resolution |
+| TempDesired | integer| 8 - 35, 1degC resolution | To/From ESP | YES |
 | TempMax | integer | typ 35 | From ESP | n/a |
 | TempMin | integer | typ 8 | From ESP | n/a |
 | Thermostat | int | 0,1 | To/From ESP | YES |
