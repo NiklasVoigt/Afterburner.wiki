@@ -7,6 +7,7 @@
 | FanRPM | integer | |
 | GlowCurrent | float | 10mA resolution |
 | GlowVoltage | float | 0.1V resolution |
+| NVsave | int | 1 |
 | PumpActual | float | 0.1Hz resolution |
 | PumpFixed | float | 0.1Hz resolution |
 | PumpPrime | int | 0,1 |
