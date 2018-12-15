@@ -1,5 +1,5 @@
 | **Name** | **Value Type** | **Typical Values** | **Direction** | **Require NVsave** |
-| ------ | ------ | ------ | ------ | ------ |
+| ------ | ------ | ------ | ------ | :------: |
 | Date | string | dd/mm/yyyy | To ESP | no |
 | DateTime | string | dd/mm/yyyy HH:mm:ss | To ESP | no |
 | ErrorState | integer | 0,1,2,3,4,5,6,7,8,9,10,11 | From ESP | n/a |
