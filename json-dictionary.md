@@ -24,7 +24,6 @@
 | TempMin | integer | typ 8 |
 | Thermostat | int | 0,1 |
 | Time | string | HH:mm:ss |
-| TimeUnix | long | secs since Jan 1 1970 |
 | Timer1Days | string | Mon,Tue,Wed,Thu,Fri,Sat,Sun,Next |
 | Timer1Repeat | boolean | true/false |
 | Timer1Start | string | HH:MM |
