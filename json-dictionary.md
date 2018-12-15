@@ -13,7 +13,7 @@
 | PumpPrime | int | 0,1 |
 | PumpMax | float | 0.1Hz resolution |
 | PumpMin | float | 0.1Hz resolution |
-| Refresh | int | 1 |
+| Refresh | int | must be 8861 |
 | RunState | integer | 0,1,2,3,4,5,6,7,8 |
 | SystemVoltage | float | 0.1V resolution |
 | TempBody | integer | 1degC resolution |
