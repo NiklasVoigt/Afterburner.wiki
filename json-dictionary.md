@@ -1,6 +1,7 @@
 | Name | Value Type | Typical Values |
 | ------ | ------ | ------ |
 | Date | string | dd/mm/yyyy |
+| DateTime | string | dd/mm/yyyy HH:mm:ss |
 | ErrorState | integer | 0,1,2,3,4,5,6,7,8,9,10,11 |
 | FanMax | float | RPM |
 | FanMin | float | RPM |
@@ -22,7 +23,7 @@
 | TempMax | integer | typ 35 |
 | TempMin | integer | typ 8 |
 | Thermostat | int | 0,1 |
-| Time | string | HH:MM:SS |
+| Time | string | HH:mm:ss |
 | TimeUnix | long | secs since Jan 1 1970 |
 | Timer1Days | string | Mon,Tue,Wed,Thu,Fri,Sat,Sun,Next |
 | Timer1Repeat | boolean | true/false |
