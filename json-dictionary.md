@@ -7,13 +7,13 @@
 | FanRPM | integer | |
 | GlowCurrent | float | 10mA resolution |
 | GlowVoltage | float | 0.1V resolution |
-| NVsave | int | 1 |
+| NVsave | int | must be 8861 |
 | PumpActual | float | 0.1Hz resolution |
 | PumpFixed | float | 0.1Hz resolution |
 | PumpPrime | int | 0,1 |
 | PumpMax | float | 0.1Hz resolution |
 | PumpMin | float | 0.1Hz resolution |
-| Refresh | int | must be 8861 |
+| Refresh | int | 1 |
 | RunState | integer | 0,1,2,3,4,5,6,7,8 |
 | SystemVoltage | float | 0.1V resolution |
 | TempBody | integer | 1degC resolution |
