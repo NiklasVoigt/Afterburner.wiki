@@ -1,4 +1,4 @@
-| Name | Value Type | Typical Values | Direction | Require NVsave |
+| *Name* | Value Type | Typical Values | Direction | Require NVsave |
 | ------ | ------ | ------ | ------ | ------ |
 | Date | string | dd/mm/yyyy | To ESP | no |
 | DateTime | string | dd/mm/yyyy HH:mm:ss | To ESP | no |
