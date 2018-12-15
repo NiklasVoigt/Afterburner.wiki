@@ -25,7 +25,7 @@
 | Thermostat | int | 0,1 |
 | Time | string | HH:mm:ss |
 | Timer1Days | string | Mon,Tue,Wed,Thu,Fri,Sat,Sun,Next |
-| Timer1Repeat | boolean | true/false |
+| Timer1Repeat | integer| 0,1 |
 | Timer1Start | string | HH:MM |
 | Timer1Stop | string | HH:MM |
 | Timer2Days | string | Mon,Tue,Wed,Thu,Fri,Sat,Sun,Next |
