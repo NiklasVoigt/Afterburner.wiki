@@ -3,7 +3,7 @@ Libraries required to be added to Arduino environment.
 **ESP32** 
 
 https://dl.espressif.com/dl/package_esp32_index.json (V1.0.0)<BR>
-https://dl.espressif.com/dl/package_esp32_dev_index.json (V1.0.1-RC1)  **See note abut AsyncTCP**
+https://dl.espressif.com/dl/package_esp32_dev_index.json (V1.0.1-RC1)  **See note about AsyncTCP**
 
    - WifiManager :  The one from stock library manager didn't work with esp32, try [https://github.com/tzapu/WiFiManager/tree/development](https://github.com/tzapu/WiFiManager/tree/development)
 
