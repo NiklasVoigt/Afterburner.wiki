@@ -6,4 +6,4 @@ Home page for Diesel Heater documentation
 
 ## ESP32 Considerations
 
-[Bootloading production PCBs](Flashing-Production-PCB-via-USB-serial-port)
+[Bootloading production PCBs](Flashing-Production-PCBs-via-USB-serial-port)
