@@ -11,7 +11,7 @@ Only the GND, power, Tx & Rx pins are connected on the production PCB. <BR>
 **Note that the ESP32 is a 3.3V processor, so ensure the board is set to 3.3V mode.**
 
 ## Bootload Process
-###Prepare the ESP for bootload.
+### Prepare the ESP for bootload.
 The ESP32 processor needs to be prepared for bootloading by following the following sequence: <BR>
 1. Press and HOLD the EN button.
 1. Press and HOLD the BOOT button.
@@ -29,7 +29,7 @@ ESPtool will be unable to use the occupied serial port.
 Ensure the serial debug session is closed before the upload takes place.
 
 The above sequence can be performed at any time prior to the upload. It does not need to happen at the moment the upload is being attempted. The ESP32 will simply wait in the bootloader until triggered by ESPtool.
-###Upload
+### Upload
 After completion of compilation of the code, the Arduino environment automatically launches ESPtool.exe to upload the generated binary file to the ESP32.  
 An example (automatic) sequence follows:
 ```
