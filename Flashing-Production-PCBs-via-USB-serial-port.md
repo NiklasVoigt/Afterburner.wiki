@@ -12,7 +12,7 @@ Only the GND, power, Tx & Rx pins are connected on the production PCB. <BR>
 In the example shown below, the jumper can actually be left out, and avoids conflicting supplies.
 
 ![FTDI232.](uploads/6eb99df0394d1cf840528267c367db84/FTDI232..jpg)
-<img src="uploads/a2f3ec5f41946746a97bc58f61ae41a7/20190110_201613.jpg" alt="FTDI connected to PCB" width="300"/>
+<img src="uploads/c66822991fab9127b8f79ec6e83e7c74/20190110_201613.jpg" alt="FTDI connected to PCB" width="300"/>
 
 ## Bootload Process
 ### Prepare the ESP for bootload.
