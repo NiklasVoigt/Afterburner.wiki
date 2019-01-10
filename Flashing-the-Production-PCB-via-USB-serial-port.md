@@ -15,7 +15,7 @@ The ESP32 processor needs to be prepared for bootloading by following the follow
 1. Press and HOLD the EN button.
 1. Press and HOLD the BOOT button.
 1. Release the EN button.
-1. Release the EN button.
+1. Release the BOOT button.
 
 If a serial debug session is active, the following message should appear:  
 
