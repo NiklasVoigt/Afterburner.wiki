@@ -6,7 +6,7 @@ The production PCB provides pushbuttons for the EN and BOOT pins, and is actuall
 
 ## Required Hardware
 No USB support is available on the production PCB. <BR>
-To provide a USB to serial connection, a FTDI232 USB adapter is required.<BR>
+To provide a USB to serial connection, a **FTDI232 USB adapter** is required.<BR>
 Only the GND, power, Tx & Rx pins are connected on the production PCB. <BR>
 **Note that the ESP32 is a 3.3V processor, so ensure the board is set to 3.3V mode.**
 
