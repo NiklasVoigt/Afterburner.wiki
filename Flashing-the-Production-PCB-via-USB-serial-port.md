@@ -83,7 +83,7 @@ Leaving...
 Hard resetting via RTS pin...
 
 ```
-**Completion of upload**
+### Completion of upload
 Despite ESPtool advising it has rebooted the processor, this did not happen because only the data lines are connected. RTS is not brought through.    
 Once uploading is completed, you finally need to **press and release the EN button** to reboot the ESP32 processor.   
 The BOOT switch should not be operated at this time.
