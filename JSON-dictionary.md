@@ -20,6 +20,7 @@ Certain commands are used to alter the non volatile settings stored by the contr
 | ErrorString | string | "verbose description" | From ESP | n/a | |
 | FanMax | float | RPM | To/From ESP | **YES** | |
 | FanMin | float | RPM | To/From ESP | **YES** | |
+| FanSensor | integer | 1,2 | To/From ESP | **YES** | |
 | FanRPM | integer | RPM | From ESP | n/a | |
 | GlowCurrent | float | 10mA resolution | From ESP | n/a | |
 | GlowVoltage | float | 0.1V resolution | From ESP | n/a | |
