@@ -13,8 +13,8 @@ These sockets are also used to allow a FTDI232 USB adapter to be plugged in for 
 **M3 Nylon screws and nuts** to secure OLED module.
 
 **0.1" JST connector sets** (3 pin) for attaching to the heater loom, and remote DS18B20 temperature sensor.  
-![JST](uploads/fd7e14a64179f690aa58711974ac3f51/JST.jpg)  
-These connections can be directly soldered to wires if desired.
+<img src="uploads/fd7e14a64179f690aa58711974ac3f51/JST.jpg" alt="JST PCB connections" width="300"/>  
+These connections can alternatively be directly soldered to wires if desired.
 
 **FTDI232 USB adapter** (or similar).  
 ![FTDI232.](uploads/f56bccf61b89999056b10fb7640166f2/FTDI232..jpg)  
