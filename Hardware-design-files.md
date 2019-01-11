@@ -35,7 +35,7 @@ These connections can alternatively be directly soldered to wires if desired.
 
 **FTDI232 USB adapter** (or similar).  
 ![FTDI232.](uploads/f56bccf61b89999056b10fb7640166f2/FTDI232..jpg)  
-This is essential for the initial upload of firmware into the ESP32.  
+This is essential for the initial [upload of firmware](Flashing-Production-PCBs-via-USB-serial-port) into the ESP32.  
 Once firmware is installed, Over The Air (OTA) programming can be used for future firmware uploads.  
 Telnet can also be used for debug stream info.
 
