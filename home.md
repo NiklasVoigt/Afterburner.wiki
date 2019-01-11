@@ -15,7 +15,8 @@ If your heater uses one of the following style controllers, this design **will**
 
 The all important part though is the control PCB within the heater.  
 This is the PCB within a blue wire enabled heater that will 100% work with this controller design.  
-<img src="uploads/e3406426b871ecb24d17eea60bd694aa/HeaterPCB.jpg" alt="Heater PCB" width="600"/>
+The blue wire interface is circled in the following photo:  
+<img src="uploads/658fbea92b4a4f3cf0386b5512f8dcd5/HeaterPCB.jpg" alt="Heater PCB" width="600"/>
 ![20190111_083207](uploads/4d758c5478777c3b2077614956d23420/20190111_083207.jpg)
 
 The important selection criteria is whether a dual transistor multiplexer is evident on the input path of the blue wire, this sort of topology **must** exist, if the wire runs direct to the microprocessor, it is most likely incompatible, and probably an analogue voltage from a pot:  
