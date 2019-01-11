@@ -23,6 +23,7 @@ Certain commands are used to alter the non volatile settings stored by the contr
 | FanRPM | integer | RPM | From ESP | n/a |
 | GlowCurrent | float | 10mA resolution | From ESP | n/a |
 | GlowVoltage | float | 0.1V resolution | From ESP | n/a |
+| InputVoltage | float | 0.1V resolution | From ESP | n/a |
 | NVsave | int | must be 8861 | To ESP | n/a |
 | PumpActual | float | 0.1Hz resolution | From ESP | n/a |
 | PumpFixed | float | 0.1Hz resolution | From ESP | n/a |
