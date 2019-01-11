@@ -9,7 +9,7 @@ The important aspect is what the electronics hardware exists at either end of th
 
 If your heater uses one of the following style controllers, this design **will** be compatible:  
 ![Rotary](uploads/24ebe408965a916fc0a0f2b5294be914/Rotary.PNG)
-<img src="uploads/1e2dbba5619b43a5e477b548c1ccc9bf/LEDcontroller.jpg" alt="LED controller" width="300"/>
+<img src="uploads/1e2dbba5619b43a5e477b548c1ccc9bf/LEDcontroller.jpg" alt="LED controller" width="200"/>
 ![LCD](uploads/4f58dde93eac36a19e8dc585b2a485ee/LCD.PNG)
 <img src="uploads/af109cddb231e7df0297d692b1e3a96b/BlueLCD.jpg" alt="Blue LCD" width="300"/>  
 
