@@ -1,4 +1,4 @@
-Libraries required to be added to Arduino environment.
+# Required libraries required to be added to Arduino environment.
 
 **ESP32** 
 
