@@ -10,4 +10,4 @@ Home page for Diesel Heater documentation
 
 ## Schematic
 
-[DieselHeater.pdf](uploads/ac247c3c6a224f8358a476d78e4b467f/DieselHeater.pdf)
+[DieselHeater.pdf](uploads/fdae5fae2f96549175ded789e84dc991/DieselHeater.pdf)
