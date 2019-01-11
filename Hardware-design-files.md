@@ -1,4 +1,4 @@
-## Schematic
+## Schematic & Bill of Materials
 
 [DieselHeater.pdf](uploads/fdae5fae2f96549175ded789e84dc991/DieselHeater.pdf)
 
