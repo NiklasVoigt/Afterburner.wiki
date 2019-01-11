@@ -7,7 +7,7 @@ The design presented here will only work with heaters that use a "blue wire inte
 Of course the colour of the wire is only that of a PVC sheath.  
 The important aspect is what the electronics hardware exists at either end of the blue wire.
 
-If your heater uses one of the following style controllers, this design *will* be compatible:  
+If your heater uses one of the following style controllers, this design **will** be compatible:  
 ![Rotary](uploads/24ebe408965a916fc0a0f2b5294be914/Rotary.PNG)
 <img src="uploads/1e2dbba5619b43a5e477b548c1ccc9bf/LEDcontroller.jpg" alt="LED controller" width="300"/>
 ![LCD](uploads/4f58dde93eac36a19e8dc585b2a485ee/LCD.PNG)
