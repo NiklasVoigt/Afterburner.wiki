@@ -1,4 +1,4 @@
-# WiFi Manager Configuration
+# WiFi Configuration
 
 ## Introduction
 The ESP32 processor used in the diesel heater controller can function in the following WiFi operation modes:
@@ -15,6 +15,15 @@ The laziest way is to hard code this into the firmware, which has obvious disadv
 A better way is to make use of the WiFiManager library, whereby a special web page is enabled allowing a user to firstly connect directly to the ESP32 over WiFi via its own Access Point, and then define the credentials for the network to connect to.  
 
 Once defined, the ESP32 then runs in STA+AP mode, allowing direct client connections, or clients from the host WiFi network to connect.
+
+## WiFi mode indication
+The current operational mode of the WiFi system can be ascertained by observing the icon in the OLED display's header:
+
+| AP only | STA+AP | Config Portal |
+| ------ | ------ | ------ |
+| ![wifiIconAP](uploads/8a21013047c7b3b8cfd1a9fe3fcbe6fb/wifiIconAP.bmp) | ![wifiIcon](uploads/9c057308eeaf7b13e65adf5528224ed7/wifiIcon.bmp) | ![wifiIconCFG](uploads/c80921eaba94f55c63696ae606d51ec3/wifiIconCFG.bmp) |
+
+When enabled, the Config Portal is always available via the ESP32's Access Point. If station credentials are stored, it will also be available via the the STA IP address.
 
 ## Initial configuration
 The very first time firmware is loaded into the ESP32, obviously no credentials have ever been defined.  
@@ -47,7 +56,26 @@ To assist in determining how long your press of the BOOT button has been, the Wi
 |  Initial press  |  1 second hold  |  5 second hold  |  
 |  ------  |  ------  |  ------  |
 | Config Portal | Heater control | Erase credentials, Config Portal |
-|  ![wifiIconCFG](uploads/165f6277f9edb7cffb323b0139e3d909/wifiIconCFG.bmp)  |  ![wifiIconAP](uploads/4ef9992facf2744d99355de21f5b63db/wifiIconAP.bmp) _or_ <BR>![wifiIcon](uploads/5aa756c617d09735441cf0288a1f7bc0/wifiIcon.bmp) |  ![wifiIconCFG](uploads/165f6277f9edb7cffb323b0139e3d909/wifiIconCFG.bmp)  |
+|  ![wifiIconCFG](uploads/165f6277f9edb7cffb323b0139e3d909/wifiIconCFG.bmp)  |  ![wifiIconHTR](uploads/ce2681e79a3f74ea3a79b03fa57c107e/wifiIconHTR.bmp) |  ![wifiIconERS](uploads/3a4f580b9bf338d866be1061bfe04609/wifiIconERS.bmp)  |
+
+### Wifi details OLED menu
+An OLED menu is available to present the IP address(es) of the heater controller, and can also be used to enable/disable the Configuration Portal.  
+Using the left/right navigation keys, a menu that looks something like this can be found.
+
+Upon initial entry, the navigation arrows are selected at the bottom of the screen.  
+The current Wifi Mode will be presented in inverse text, along with the appropriate IP addresses for the active mode.
+Pressing left or right will navigate to the previous or next menu.
+Pressing the down switch will toggle from showing the IP addresses to showing the MAC addresses of the Wifi connections, this may be required for router configurations.  
+
+Pressing the up switch will move the selection box to where the inverted text existed.  
+You can now toggle WiFi mode between the Configuration Portal or Web Server, or erase credentials and open the Configuration Portal:  
+
+   - Press centre button - Toggle between the Configuration Portal, or the heater control web pages
+   - Hold centre button > 4 seconds - Erase WiFi credentials and enter the Configuration Portal
+
+The long hold duration expiring is made evident by the STA detail disappearing from the OLED, and the WiFi mode becoming AP only.
+
+Once released, a reboot sequence is initiated, and the new mode that will become active is presented upon the OLED display.
 
 
 
