@@ -42,8 +42,9 @@ Here we use it to start or stop the WiFi Manager:
    - &gt; 5 seconds - Erase existing credentials and enable the configuration portal.  
 All of the above actions result in the processor being restarted via reset, bringing up a notification on the OLED display.
 
-To assist in determining how long your press of the BOOT button has been, the WiFi icon on the OLED will be adorned with a subtext showing the mode the ESP32 will reboot into:
-![wifiIconCFG](uploads/165f6277f9edb7cffb323b0139e3d909/wifiIconCFG.bmp) - ![wifiIconAP](uploads/4ef9992facf2744d99355de21f5b63db/wifiIconAP.bmp) - ![wifiIconCFG](uploads/165f6277f9edb7cffb323b0139e3d909/wifiIconCFG.bmp)
+To assist in determining how long your press of the BOOT button has been, the WiFi icon on the OLED will be adorned with a subtext showing the mode the ESP32 will reboot into:  
+|  Initial press  |  1 second hold  |  5 second hold  |  
+|  ![wifiIconCFG](uploads/165f6277f9edb7cffb323b0139e3d909/wifiIconCFG.bmp)  |  ![wifiIconAP](uploads/4ef9992facf2744d99355de21f5b63db/wifiIconAP.bmp)  |  ![wifiIconCFG](uploads/165f6277f9edb7cffb323b0139e3d909/wifiIconCFG.bmp)  |
 
 
 
