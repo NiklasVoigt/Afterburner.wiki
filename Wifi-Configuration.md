@@ -26,6 +26,9 @@ The current operational mode of the WiFi system can be ascertained by observing 
 When enabled, the Config Portal is always available via the ESP32's Access Point.  
 If station credentials are stored, it will also be available via the the STA IP address.
 
+If AP is shown, the heater control web page is only available via the hosted Access Point.
+If a clean WiFi icon is shown, the heater control web page is available via the hosted Access Point, or STA IP address.
+
 ## Initial configuration
 The very first time firmware is loaded into the ESP32, obviously no credentials have ever been defined.  
 Therefore the ESP32 boots up only hosting its own Access Point.
