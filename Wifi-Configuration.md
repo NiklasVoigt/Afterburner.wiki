@@ -23,7 +23,8 @@ The current operational mode of the WiFi system can be ascertained by observing 
 | ------ | ------ | ------ |
 | ![wifiIconAP](uploads/8a21013047c7b3b8cfd1a9fe3fcbe6fb/wifiIconAP.bmp) | ![wifiIcon](uploads/9c057308eeaf7b13e65adf5528224ed7/wifiIcon.bmp) | ![wifiIconCFG](uploads/c80921eaba94f55c63696ae606d51ec3/wifiIconCFG.bmp) |
 
-When enabled, the Config Portal is always available via the ESP32's Access Point. If station credentials are stored, it will also be available via the the STA IP address.
+When enabled, the Config Portal is always available via the ESP32's Access Point.  
+If station credentials are stored, it will also be available via the the STA IP address.
 
 ## Initial configuration
 The very first time firmware is loaded into the ESP32, obviously no credentials have ever been defined.  
