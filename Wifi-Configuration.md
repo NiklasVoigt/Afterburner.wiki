@@ -64,22 +64,27 @@ To assist in determining how long your press of the BOOT button has been, the Wi
 
 ### Wifi details OLED menu
 An OLED menu is available to present the IP address(es) of the heater controller, and can also be used to enable/disable the Configuration Portal.  
-Using the left/right navigation keys, a menu that looks something like this can be found.
+Using the left/right navigation keys, a menu that looks something like this can be found:  
+<img src="uploads/2ed1dc43f705ae60d8d779fc9baa5686/APonly.jpg" alt="IP address" width="250"/>  
 
 Upon initial entry, the navigation arrows are selected at the bottom of the screen.  
 The current Wifi Mode will be presented in inverse text, along with the appropriate IP addresses for the active mode.
-Pressing left or right will navigate to the previous or next menu.
-Pressing the down switch will toggle from showing the IP addresses to showing the MAC addresses of the Wifi connections, this may be required for router configurations.  
+Pressing **left** or **right** will navigate to the previous or next menu.  
+Pressing the **down** switch will toggle from showing the IP addresses to showing the MAC addresses of the Wifi connections, this may be required for router configurations.  
+<img src="uploads/8ca81012cf8681a58919f0c0c0f9f1d8/MAC.jpg" alt="MAC address" width="250"/>  
 
-Pressing the up switch will move the selection box to where the inverted text existed.  
+Pressing the **up** switch will move the selection box to where the inverted text existed.  
+<img src="uploads/8656ff109d2e28a1dff5845da6d82a12/APonlyToggle.jpg" alt="MAC address" width="250"/>  
+
 You can now toggle WiFi mode between the Configuration Portal or Web Server, or erase credentials and open the Configuration Portal:  
 
    - Press centre button - Toggle between the Configuration Portal, or the heater control web pages
    - Hold centre button > 4 seconds - Erase WiFi credentials and enter the Configuration Portal
 
-The long hold duration expiring is made evident by the STA detail disappearing from the OLED, and the WiFi mode becoming AP only.
+If STA credentials are existing, the long hold duration expiring is made evident by the STA details disappearing from the OLED, and the WiFi mode becoming AP only.
 
-Once released, a reboot sequence is initiated, and the new mode that will become active is presented upon the OLED display.
+Once released, a reboot sequence is initiated, and the new mode that will become active is presented upon the OLED display.  
+<img src="uploads/88ef8348f7bb2f649a670ac1afd24f8a/ConfigReboot.jpg" alt="MAC address" width="250"/>  
 
 
 
