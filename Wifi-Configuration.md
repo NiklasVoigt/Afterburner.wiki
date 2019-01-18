@@ -71,12 +71,12 @@ Upon initial entry, the navigation arrows are selected at the bottom of the scre
 The current Wifi Mode will be presented in inverse text, along with the appropriate IP addresses for the active mode.  
 
 Pressing **left** or **right** will navigate to the previous or next menu.  
-Pressing the **down** switch will toggle from showing the IP addresses to showing the MAC addresses of the Wifi connections, this may be required for router configurations.  
+Pressing the **down** switch will toggle from showing the IP address(es) to showing the MAC address(es) of the Wifi connection(s), this may be useful for router configurations when applying a fixed IP for the STA connection.  
 <img src="uploads/8ca81012cf8681a58919f0c0c0f9f1d8/MAC.jpg" alt="MAC address" width="250"/>  
 
 #### Toggling between Configuration Portal, or Heater web pages
 Pressing the **up** switch will move the selection box to where the inverted text existed.  
-<img src="uploads/8656ff109d2e28a1dff5845da6d82a12/APonlyToggle.jpg" alt="MAC address" width="250"/>  
+<img src="uploads/8656ff109d2e28a1dff5845da6d82a12/APonlyToggle.jpg" alt="WiFi Mode toggle" width="250"/>  
 
 You can now toggle WiFi mode between the Configuration Portal or Web Server.  
 You can also erase any existing credentials and open the Configuration Portal:  
@@ -87,7 +87,7 @@ You can also erase any existing credentials and open the Configuration Portal:
 If STA credentials are existing, the long hold duration expiring is made evident by the STA details disappearing from the OLED, and the WiFi icon becoming AP only.
 
 Once released, a reboot sequence is initiated, and the new mode that will become active is presented upon the OLED display.  
-<img src="uploads/88ef8348f7bb2f649a670ac1afd24f8a/ConfigReboot.jpg" alt="MAC address" width="250"/>  
+<img src="uploads/88ef8348f7bb2f649a670ac1afd24f8a/ConfigReboot.jpg" alt="Reboot OLED indication" width="250"/>  
 
 ### Heater web page - invoking WiFi Manager
 If the heater web page is currently being served, the Configuration Portal can be started by adding **/wmconfig** to the end of the browser URL: eg: **http://192.168.4.1/wmconfig**
@@ -99,5 +99,8 @@ Using a web browser, navigate to the heater controller's IP address. eg http://1
 This will present the configuration portal.  
 The following images show the initial entry to the portal; defining the credentials; and finally the completed Config portal, after a reboot.
 <img src="uploads/047c062ab5600ace2707b25c2101c9d8/STAstart.jpg" alt="Initial Config Portal" width="250"/><img src="uploads/7f6362e8589242438521ba39acf9e697/STAconfig.jpg" alt="Defining credentials" width="250"/><img src="uploads/71e52f83933775a3b876f26663b46b45/STAdone.jpg" alt="Configured STA" width="250"/>  
+
+Finally the OLED WiFi menu will also show the controller is now configured for STA+AP mode:  
+<img src="uploads/921821bef2bd2ea63392ac5dcc48c64a/STAandAP.jpg" alt="Final STA+AP mode" width="250"/>
 
 
