@@ -93,4 +93,10 @@ If the heater web page is currently being served, the Configuration Portal can b
 
 The heater controller accept the command, setup to start the Config portal and finally reboot. Once again presenting a reboot notification upon the OLED display.  
 
+## Configuration Portal
+Using a web browser, navigate to the heater controller's IP address. eg http://192.168.4.1/  
+This will present the configuration portal.  
+The following images show the initial entry to the portal; defining the credentials; and finally the completed Config portal, after a reboot.
+<img src="uploads/047c062ab5600ace2707b25c2101c9d8/STAstart.jpg" alt="Initial Config Portal" width="250"/><img src="uploads/7f6362e8589242438521ba39acf9e697/STAconfig.jpg" alt="Defining credentials" width="250"/><img src="uploads/71e52f83933775a3b876f26663b46b45/STAdone.jpg" alt="Configured STA" width="250"/>  
+
 
