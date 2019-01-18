@@ -21,7 +21,7 @@ The current operational mode of the WiFi system can be ascertained by observing 
 
 | AP only | STA+AP | Config Portal |
 | ------ | ------ | ------ |
-| ![wifiIconAP](uploads/8a21013047c7b3b8cfd1a9fe3fcbe6fb/wifiIconAP.bmp) | ![wifiIcon](uploads/9c057308eeaf7b13e65adf5528224ed7/wifiIcon.bmp) | ![wifiIconCFG](uploads/c80921eaba94f55c63696ae606d51ec3/wifiIconCFG.bmp) |
+| ![wifiIconAPx2](uploads/967d850ac15c88e467fab2cd44c34a79/wifiIconAPx2.bmp) | ![wifiIconx2](uploads/1d9273a33aca903047b7811726c9bf62/wifiIconx2.bmp) | ![wifiIconCFGx2](uploads/3e6c6eb14d282feb0beffde5dc116823/wifiIconCFGx2.bmp) |
 
 When enabled, the Config Portal is always available via the ESP32's Access Point.  
 If station credentials are stored, it will also be available via the the STA IP address.
@@ -60,7 +60,7 @@ To assist in determining how long your press of the BOOT button has been, the Wi
 |  Initial press  |  1 second hold  |  5 second hold  |  
 |  ------  |  ------  |  ------  |
 | Config Portal | Heater control | Erase credentials, Config Portal |
-|  ![wifiIconCFG](uploads/165f6277f9edb7cffb323b0139e3d909/wifiIconCFG.bmp)  |  ![wifiIconHTR](uploads/ce2681e79a3f74ea3a79b03fa57c107e/wifiIconHTR.bmp) |  ![wifiIconERS](uploads/3a4f580b9bf338d866be1061bfe04609/wifiIconERS.bmp)  |
+|  ![wifiIconCFGx2](uploads/3e6c6eb14d282feb0beffde5dc116823/wifiIconCFGx2.bmp)  |  ![wifiIconHTRx2](uploads/e2e9dbeb67447511c85e72988b9941b6/wifiIconHTRx2.bmp) |  ![wifiIconERSx2](uploads/5d6c1bb152a0f448cb6672758ed8782f/wifiIconERSx2.bmp)  |
 
 ### Wifi details OLED menu
 An OLED menu is available to present the IP address(es) of the heater controller, and can also be used to enable/disable the Configuration Portal.  
