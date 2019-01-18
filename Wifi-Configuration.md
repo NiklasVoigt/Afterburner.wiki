@@ -68,7 +68,8 @@ Using the left/right navigation keys, a menu that looks something like this can 
 <img src="uploads/2ed1dc43f705ae60d8d779fc9baa5686/APonly.jpg" alt="IP address" width="250"/>  
 
 Upon initial entry, the navigation arrows are selected at the bottom of the screen.  
-The current Wifi Mode will be presented in inverse text, along with the appropriate IP addresses for the active mode.
+The current Wifi Mode will be presented in inverse text, along with the appropriate IP addresses for the active mode.  
+
 Pressing **left** or **right** will navigate to the previous or next menu.  
 Pressing the **down** switch will toggle from showing the IP addresses to showing the MAC addresses of the Wifi connections, this may be required for router configurations.  
 <img src="uploads/8ca81012cf8681a58919f0c0c0f9f1d8/MAC.jpg" alt="MAC address" width="250"/>  
