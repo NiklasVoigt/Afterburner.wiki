@@ -1,7 +1,7 @@
 # WiFi Configuration
 
 ## Introduction
-The ESP32 processor used in the diesel heater controller can function in the following WiFi operation modes:
+The ESP32 processor as used in the diesel heater controller can function in the following WiFi operation modes:
    - AP - Access Point - clients can directly connect
    - STA - Station mode - connecting to an existing WiFi network
    - STA+AP - Simultaneous Station and Access Point
