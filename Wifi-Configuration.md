@@ -34,8 +34,8 @@ The very first time firmware is loaded into the ESP32, obviously no credentials 
 Therefore the ESP32 boots up only hosting its own Access Point.
 
 The credentials for this Access Point are as follows:
-   - SSID: BTCESP32
-   - Password: thereisnospoon
+   - SSID: **BTCESP32**
+   - Password: **thereisnospoon**
 
 Once a client gains access to the heater controller over WiFi, they can then open a web browser to IP address **192.168.4.1**.  
 By default this will be the usual heater control web page.
