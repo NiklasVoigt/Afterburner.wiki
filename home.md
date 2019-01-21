@@ -22,7 +22,7 @@ The blue wire interface is circled in the following photo:
 The important selection criteria is whether a dual transistor multiplexer is evident on the input path of the blue wire, this sort of topology **must** exist, if the wire runs direct to the microprocessor, it is most likely incompatible, and probably an analogue voltage from a pot:  
 ![BlueWireIF](uploads/491d71e7576b446351d4634d30e1a038/BlueWireIF.PNG)
 
-
+### Incompatible Control board
 This heater PCB is **DEFINITELY NOT COMPATIBLE**  
 The buzzer is the first giveaway, plus the lack of a main relay.
 The controller will also just be a basic pot and switches.
