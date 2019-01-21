@@ -1,3 +1,9 @@
+# ESP32 build settings
+
+The compiled binary size with WiFi code exceeds 1Mbyte, so you cannot use the default partition scheme.
+You must instead use Minimal SPIFFS.
+
+
 # Required libraries to be added to Arduino environment.
 
 **ESP32** 
@@ -27,3 +33,4 @@ https://dl.espressif.com/dl/package_esp32_dev_index.json (V1.0.1-RC1)  **See not
    - Adafruit_GFX: https://github.com/adafruit/Adafruit-GFX-Library
 
    - Adafruit SH1106 (for ESP32): https://github.com/nhatuan84/esp32-sh1106-oled
+
