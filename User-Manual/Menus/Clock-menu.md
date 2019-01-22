@@ -77,7 +77,7 @@ If a timer has been set, it will now appear on the top of the screen:
 
 If the timer is set to repeat, the icon will gain an arrow looping about the icon:  
 
-| Once | Repeating |
+| One time timer | Repeating timer |
 | ------ | ------ |
 | ![ScreenTimerIconOnce](uploads/1776b92a8f3d64d95dde6374f8a12644/ScreenTimerIconOnce.jpg) | ![ScreenTimerIconRepeat](uploads/68969a1c924ff279eab1b3b5e150fa10/ScreenTimerIconRepeat.jpg) |  
 
