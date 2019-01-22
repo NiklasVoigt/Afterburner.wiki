@@ -54,7 +54,7 @@ Once enabled, the days can be selected by using the Left / Right keys.
 A day can be enabled or disabled by using the Up / Down keys.  
 A day is enabled when shown in inverse text.
 
-Leave this edit mode by once again holding the Right key.  
+Leave this edit mode by pressing the Centre key.  
 Assuming certain days were selected, the selection menu will change to "Hold Right" indicating there are days defined.  
 <img src="uploads/26be61a2f74cce469dc303d641a92917/ScreenTimerHoldRight.jpg" alt="Timer days" width="250"/>  
 If you move away from that field, you will then be able to see the enabled days.  
