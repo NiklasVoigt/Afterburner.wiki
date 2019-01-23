@@ -23,7 +23,7 @@ Note that the fan icon rotates to indicate the fan is running, along with the me
 ![ScreenDetailedGlowOn](uploads/48a4af091a68fe0cf4e3ddb23e508ea0/ScreenDetailedGlowOn.jpg)
 
 It takes about a minute for the glow plug to receive full power, at which point the pump then starts.  
-The Pump being active is indicated by an animated rip, along with the actual pump rate:  
+The Pump being active is indicated by an animated fuel droplet, along with the actual pump rate:  
 ![ScreenDetailedPumpOn](uploads/55de740283cf89c755995ef72fb98e7d/ScreenDetailedPumpOn.jpg)
 
 The pump starts at a slow speed and steadily rises, along with fan speed to get the heater ignited.  
