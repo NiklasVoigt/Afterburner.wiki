@@ -27,7 +27,7 @@ The Pump being active is indicated by an animated fuel droplet, along with the a
 ![ScreenDetailedPumpOn](uploads/55de740283cf89c755995ef72fb98e7d/ScreenDetailedPumpOn.jpg)
 
 The pump starts at a slow speed and steadily rises, along with fan speed to get the heater ignited.  
-Ignition tends to be sensed once the body temperature of the heat exchanger has risen by about 5-10 degC.
+Ignition tends to be sensed once the body temperature of the heat exchanger has risen by about 5-10 degC.  
 The heat exchanger temperature being reported in the right hand side "thermometer bulb", and the actual value below:  
 ![ScreenDetailedIgnited](uploads/646d40e69e4aad7eaf434301110684e1/ScreenDetailedIgnited.jpg)
 
