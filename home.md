@@ -31,7 +31,7 @@ The controller will also just be a basic pot and switches.
 
 ## Software design
 
-[Required Arduino Libraries](required-libaries)
+[Required Arduino Libraries](ESP32-Arduino-build-&-required-libaries)
 
 [JSON dictionary](json-dictionary)
 
