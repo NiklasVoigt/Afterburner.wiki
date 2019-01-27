@@ -8,8 +8,10 @@ You must instead use Minimal SPIFFS.
 
 **ESP32** 
 
-https://dl.espressif.com/dl/package_esp32_index.json (V1.0.0)<BR>
-https://dl.espressif.com/dl/package_esp32_dev_index.json (V1.0.1-RC1)  **See note about AsyncTCP**
+https://dl.espressif.com/dl/package_esp32_index.json (V1.0.0)  
+https://dl.espressif.com/dl/package_esp32_dev_index.json (V1.0.1-RC1)  **See note about AsyncTCP**  
+**RECOMMENDED V1.0.1**: https://github.com/espressif/arduino-esp32 or 
+https://dl.espressif.com/dl/package_esp32_index.json (V1.0.0) **See note about AsyncTCP**<BR>
 
    - WifiManager :  The one from stock library manager didn't work with esp32, try [https://github.com/tzapu/WiFiManager/tree/development](https://github.com/tzapu/WiFiManager/tree/development)
 
@@ -22,7 +24,7 @@ https://dl.espressif.com/dl/package_esp32_dev_index.json (V1.0.1-RC1)  **See not
    - ESPAsyncWebServer: https://github.com/me-no-dev/ESPAsyncWebServer
 
    - AsyncTCP: https://github.com/me-no-dev/AsyncTCP
-> If using ESP32-1.0.1-RC1, you must use [the idf-update branch](https://github.com/me-no-dev/AsyncTCP/tree/idf-update) AsyncTCP
+> If using ESP32-1.0.1-RC1 (or later), you must use [the idf-update branch](https://github.com/me-no-dev/AsyncTCP/tree/idf-update) AsyncTCP
 
    - WebSockets: https://github.com/Links2004/arduinoWebSockets
 
