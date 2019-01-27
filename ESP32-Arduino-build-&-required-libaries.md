@@ -19,8 +19,6 @@ https://dl.espressif.com/dl/package_esp32_index.json (V1.0.1)
 
    - DallasTemperature: [https://github.com/milesburton/Arduino-Temperature-Control-Library](https://github.com/milesburton/Arduino-Temperature-Control-Library)
 
-   - AsyncTCP: https://github.com/me-no-dev/AsyncTCP  
-
    - WebSockets: https://github.com/Links2004/arduinoWebSockets
 
    - RTClib: https://github.com/adafruit/RTClib
