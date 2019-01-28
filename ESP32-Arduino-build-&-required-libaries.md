@@ -1,7 +1,11 @@
 # ESP32 build settings
 
-The compiled binary size with WiFi code exceeds 1Mbyte, so you cannot use the default partition scheme.
-You must instead use Minimal SPIFFS.
+When the compiled binary size with WiFi code approaches 1Mbyte, for some weird obtuse reason the Default Partition Scheme produces weird behaviour (despite 1.4MB being available); eg:
+   - Watchdog timeouts during reboot, causing a constant reboot cycle (visible via serial port debug)
+   - Web pages not being served
+   - TelnetSpy not responding to telnet connections
+
+**For reliable operation, you must use the Minimal SPIFFS Partition Scheme in the Arduino board configuration options.**
 
 
 # Required libraries to be added to Arduino environment.
