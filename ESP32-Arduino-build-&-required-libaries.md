@@ -36,7 +36,7 @@ https://dl.espressif.com/dl/package_esp32_index.json (V1.0.1)
 
    - RTClib: https://github.com/adafruit/RTClib
 
-   - ArduinoJSON: https://github.com/bblanchon/ArduinoJson  
+   - ArduinoJSON: https://github.com/bblanchon/ArduinoJson
       - The Arduino IDE insists upon installing the latest version. This will not work properly.  
       - Please refer to https://arduinojson.org/v5/faq/
 
