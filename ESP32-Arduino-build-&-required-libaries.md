@@ -1,5 +1,14 @@
 # ESP32 build settings
 
+## Arduino Board Configuration
+There are quite a few ESP32 boards to select from within the Arduino IDE.  
+This make it more confusing than is really required.  
+The ESP32 processor we are targeting in this design is housed within a ESP-WROOM-32 module.  
+The de facto standard ESP32 Dev kit used this design, and it highly recommend to just pick this board configuration, even if you use a different brand; eg: DoIt.
+
+By doing so, you get a wider choice of partitions to use, which is important.
+
+## Minimal SPIFFS Partition Scheme
 When the compiled binary size with WiFi code approaches 1Mbyte, for some weird obtuse reason the Default Partition Scheme produces weird behaviour (despite 1.4MB being available); eg:
    - Watchdog timeouts during reboot, causing a constant reboot cycle (visible via serial port debug)
    - Web pages not being served
