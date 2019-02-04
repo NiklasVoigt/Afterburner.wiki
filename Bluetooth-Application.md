@@ -1,6 +1,6 @@
 # Bluetooth Application
 
-The Bluetooth application is written in App Inventor.  
+The Bluetooth application is written using MIT App Inventor.  
 As far as I know, App Inventor only targets Android devices, I do not own Apple devices!
 
 The .AIA file is saved in the repository path /AppInventor.  
