@@ -4,6 +4,4 @@
 
 <img src="uploads/a3ac19f4c102120c721b349055ccb106/Screenshot_20190204-190702.jpg" alt="Clock menu" width="300"/>   
 
-<img src="uploads/5a59d1648345271bb4be142296ba8075/Screenshot_20181217-180418.jpg" alt="Clock menu" width="300"/>   
-
 <img src="uploads/c44886dd7e90ba02b856c106376018ed/Screenshot_20190204-190638.jpg" alt="Clock menu" width="300"/>   
