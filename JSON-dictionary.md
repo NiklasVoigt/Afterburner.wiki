@@ -42,7 +42,7 @@ Certain commands are used to alter the non volatile settings stored by the contr
 | TempDesired | integer| 8 - 35, 1degC resolution | To/From ESP | **YES** | |
 | TempMax | integer | typ 35 | From ESP | n/a | |
 | TempMin | integer | typ 8 | From ESP | n/a | |
-| TempMode | integer | 0,1 | From ESP | 0=degC, 1=degF | |
+| TempMode | integer | 0,1 | From ESP | | 0=degC, 1=degF |
 | Thermostat | int | 0,1 | To/From ESP | **YES** | |
 | Time | string | HH:mm:ss | To ESP | no | |
 | Timer1Days | string | Mon,Tue,Wed,Thu,Fri,Sat,Sun,Next | To/From ESP | **YES** | |
