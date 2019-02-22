@@ -45,11 +45,8 @@ Certain commands are used to alter the non volatile settings stored by the contr
 | TempMode | integer | 0,1 | From ESP | | 0=degC, 1=degF |
 | Thermostat | int | 0,1 | To/From ESP | **YES** | |
 | Time | string | HH:mm:ss | To ESP | no | |
-| Timer1Days | string | Mon,Tue,Wed,Thu,Fri,Sat,Sun,Next | To/From ESP | **YES** | |
-| Timer1Repeat | integer| 0,1 | To/From ESP | **YES** | |
-| Timer1Start | string | HH:MM | To/From ESP | **YES** | |
-| Timer1Stop | string | HH:MM | To/From ESP | **YES** | |
-| Timer2Days | string | Mon,Tue,Wed,Thu,Fri,Sat,Sun,Next | To/From ESP | **YES** | |
-| Timer2Repeat | int | 0,1 | To/From ESP |  **YES**  | |
-| Timer2Start | string | HH:MM | To/From ESP |  **YES**  | |
-| Timer2Stop | string | HH:MM | To/From ESP |  **YES**  | |
+| TimerDays# | string | Mon,Tue,Wed,Thu,Fri,Sat,Sun,Next | To/From ESP | **YES** | # = index 1..14 |
+| TimerRepeat# | integer| 0,1 | To/From ESP | **YES** | # = index 1..14 |
+| TimerStart# | string | HH:MM | To/From ESP | **YES** | # = index 1..14 |
+| TimerStop# | string | HH:MM | To/From ESP | **YES** | # = index 1..14 |
+| TimerUpdate | integer | 1 | To/From ESP | | req/set timer info |
