@@ -51,3 +51,19 @@ Certain commands are used to alter the non volatile settings stored by the contr
 | TimerRepeat | string| # 0,1 | To/From ESP | **YES** | # = index 1..14 |
 | TimerStart | string | # HH:MM | To/From ESP | **YES** | # = index 1..14 |
 | TimerStop | string | # HH:MM | To/From ESP | **YES** | # = index 1..14 |
+
+## Notes on timer commands
+Up to 14 timers are allowed by the ESP32 firmware.  
+There are however only simple JSON names used, with being adorned with numerics.  
+This is mainly done to better support App Inventor and the Bluetooth app when decoding received JSON names. The timer associated in the command is instead sent as the first numeric in the Value field.
+
+The Names for the 14 timers are TimerStart, TimerStop, TimerRepeat & TimerDays.
+
+A couple of extra commands are used to validate the timer programming, guarding against conflicts.  
+TimerConflict & TimerRefresh.
+
+After defining a new timer definition, TimerConflict is sent from a JSON client, the Value being the new timer we wish to test against all others. If the times and days of the nominated timer conflict with any other timer, the ESP32 will send back TimerConflict, this time with the Value being the detected timer that is conflict.
+If a conflict does occur, the nominated timer is disabled by the ESP32 - removing the immediate conflict without changing the times chosen. The timer can then be revised.
+Likewise, the changed Timer status will be reflected back to the client via JSON as well.
+
+TimerRefresh is used to request a complete update of the timer information by a client, or by the ESP32 to say it has delivered all the timer information. The client can use this JSON message to only update the GUI etc once, not upon every element being sent!
