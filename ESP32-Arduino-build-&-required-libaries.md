@@ -27,6 +27,9 @@ https://github.com/me-no-dev/arduino-esp32fs-plugin
 https://github.com/espressif/arduino-esp32 *or*  
 https://dl.espressif.com/dl/package_esp32_index.json (V1.0.1)
 
+**Libraries - now included in /src/Afterburner/src/Libraries**
+___DO NOT ADD TO ARDUINO IDE___
+
    - WifiManager :  The one from stock library manager didn't work with esp32, try [https://github.com/tzapu/WiFiManager/tree/development](https://github.com/tzapu/WiFiManager/tree/development)
 
    - TelnetSpy : https://github.com/yasheena/telnetspy
