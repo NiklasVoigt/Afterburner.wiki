@@ -10,7 +10,7 @@ The reason for change?
 PlatformIO supports inline debugging using JTAG via an ESP-PROG device WINNER WINNER, CHICKEN DINNER!  
 I have still yet to receive my ESP-PROG, but the performance improvement just in building the app is worth it alone.
 
-You still need to select minimal-spiffs, but that is already defind in the platformio.ini file in the repository :-)
+You still need to select minimal-spiffs, but that is already defined in the platformio.ini file in the repository :-)
 
 
 ## Arduino Board Configuration
