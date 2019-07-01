@@ -1,5 +1,18 @@
 # ESP32 build settings
 
+## PlatformIO under VScode
+After putting up with the Arduino IDE interface under VScode for far too long I switched to using PlatformIO with VScode.  
+The performance change is remarkable, build take a fraction of the time the Arduino IDE takes.
+
+It is strongly recommended to use this VScode + PlatformIO combination.
+
+The reason for change?  
+PlatformIO supports inline debugging using JTAG via an ESP-PROG device WINNER WINNER, CHICKEN DINNER!  
+I have still yet to receive my ESP-PROG, but the performance improvement just in building the app is worth it alone.
+
+You still need to select minimal-spiffs, but that is already defind in the platformio.ini file in the repository :-)
+
+
 ## Arduino Board Configuration
 There are quite a few ESP32 boards to select from within the Arduino IDE.  
 This make it more confusing than is really required.  
