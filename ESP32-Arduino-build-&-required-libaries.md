@@ -20,23 +20,29 @@ When the compiled binary size with WiFi code approaches 1Mbyte, for some weird o
 Install the Arduino ESP32 filesystem uploader:
 https://github.com/me-no-dev/arduino-esp32fs-plugin
 
-# Required libraries to be added to Arduino environment.
+# Required libraries
 
-**ESP32** 
+## ESP32
+ The ESP environment must be added to the Arduino environment.
 
 https://github.com/espressif/arduino-esp32 *or*  
 https://dl.espressif.com/dl/package_esp32_index.json (V1.0.1)
 
-**Libraries - now included in /src/Afterburner/src/Libraries**
+## Libraries - now included in /src/Afterburner/src/Libraries
+
 ___DO NOT ADD TO ARDUINO IDE___
 
    - WifiManager :  The one from stock library manager didn't work with esp32, try [https://github.com/tzapu/WiFiManager/tree/development](https://github.com/tzapu/WiFiManager/tree/development)
 
    - TelnetSpy : https://github.com/yasheena/telnetspy
 
-   - OneWire: [https://github.com/stickbreaker/OneWire](https://github.com/stickbreaker/OneWire) (for ESP32)
+   - ~~OneWire: [https://github.com/stickbreaker/OneWire](https://github.com/stickbreaker/OneWire) (for ESP32)~~ _unreliable bit-banged one-wire comms_
 
-   - DallasTemperature: [https://github.com/milesburton/Arduino-Temperature-Control-Library](https://github.com/milesburton/Arduino-Temperature-Control-Library)
+   - ~~DallasTemperature: [https://github.com/milesburton/Arduino-Temperature-Control-Library](https://github.com/milesburton/Arduino-Temperature-Control-Library)~~
+
+   - esp32-owb : https://github.com/DavidAntliff/esp32-owb _reliable RMT peripheral based one-wire comms_
+
+   - esp32-ds18b20 : https://github.com/DavidAntliff/esp32-ds18b20 _works with esp32-owb_
 
    - WebSockets: https://github.com/Links2004/arduinoWebSockets
 
