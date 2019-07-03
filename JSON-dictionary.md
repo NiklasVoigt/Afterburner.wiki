@@ -16,6 +16,9 @@ Certain commands are used to alter the non volatile settings stored by the contr
 | **Name** | **Value Type** | **Typical Values** | **Direction** | **Require NVsave** | **Note** |
 | ------ | ------ | ------ | ------ | :------: | ------ |
 | BluewireStat| string | "OEM" _or_ "BTC" + ",Htr" _(if present)_ | From ESP | n/a | |
+| CyclicTemp | integer | 8-35 | To/From ESP | no | set point temperature **always**|
+| CyclicOff | integer | 0,2-10 | To/From ESP | **YES** | cyclic off threshold (1 is invalid) 0=disabled |
+| CyclicOn | integer | -20-0 | To/From ESP | **YES** | cyclic restart threshold |
 | Date | string | dd/mm/yyyy | To ESP | no | |
 | DateTime | string | dd/mm/yyyy HH:mm:ss | To ESP | no | |
 | ErrorState | integer | 0,1,2,3,4,5,6,7,8,9,10,11 | From ESP | n/a | |
@@ -54,7 +57,7 @@ Certain commands are used to alter the non volatile settings stored by the contr
 | TempDesired | integer| 8 - 35, 1degC resolution | To/From ESP | **YES** | |
 | TempMax | integer | typ 35 | From ESP | n/a | |
 | TempMin | integer | typ 8 | From ESP | n/a | |
-| TempMode | integer | 0,1 | From ESP | | 0=degC<BR>1=degF |
+| TempMode | integer | 0,1 | To/From ESP | optional | 0=degC<BR>1=degF |
 | Thermostat | int | 0,1 | To/From ESP | **YES** | |
 | ThermostatMethod | int | 0,1,2 | To/From ESP | **YES** |0: Conventional  <BR>1: User deadband<BR>2: Linear Hz   |
 | ThermostatOvertemp | int | 0 ... 10 | To/From ESP | **YES** | Cyclic mode <BR>Shutdown (suspend) heater if this much over set point. <BR>0 => disabled |
