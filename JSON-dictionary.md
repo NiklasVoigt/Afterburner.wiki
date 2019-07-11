@@ -92,7 +92,7 @@ Certain commands are used to alter the non volatile settings stored by the contr
 | IP_APMAC | string | var | From ESP | AP mode MAC address |
 | IP_STA | string | var | From ESP | STA mode IP address |
 | IP_STAMAC | string | var | From ESP | STA mode MAC address |
-| IP_STAhost | string | var | From ESP | STA mode host AP name |
+| IP_STASSID | string | var | From ESP | STA mode host AP name |
 | IP_OTA | int | 0,1 | From ESP | OTA mode enabled |
 
 ## Notes on timer commands
