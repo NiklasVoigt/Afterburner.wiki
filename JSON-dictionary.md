@@ -95,6 +95,8 @@ Certain commands are used to alter the non volatile settings stored by the contr
 | IP_STASSID | string | var | From ESP | STA mode host AP name |
 | IP_OTA | int | 0,1 | From ESP | OTA mode enabled |
 
+## System Query
+
 ## Notes on timer commands
 Up to 14 timers are allowed by the ESP32 firmware.  
 There are however only simple JSON names used, not being adorned with numerics.  
