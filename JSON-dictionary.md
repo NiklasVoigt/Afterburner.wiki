@@ -102,7 +102,7 @@ Certain commands are used to alter the non volatile settings stored by the contr
 | Time | string | HH:mm:ss | To/From ESP | no | |
 | Date | string | dd/mm/yyyy | To/From ESP | no | |
 | DateTime | string | dd/mm/yyyy HH:mm:ss | To/From ESP | no | |
-| Uptime | integer | var | From ESP |  | seconds since last reboot |
+| UpTime | integer | var | From ESP |  | seconds since last reboot |
 | SysVer | string | var | From ESP |  | Release version stamp |
 | SysDate | string | var | From ESP |  | Build date of release |
 | SysFreeMem | integer | var | From ESP |  | free memory, bytes |
