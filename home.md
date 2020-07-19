@@ -18,7 +18,7 @@ The important aspect is what the electronics hardware exists at either end of th
 If your heater uses one of the following style controllers, this design **will** be compatible:  
 ![Rotary](uploads/24ebe408965a916fc0a0f2b5294be914/Rotary.PNG)
 <img src="uploads/1e2dbba5619b43a5e477b548c1ccc9bf/LEDcontroller.jpg" alt="LED controller" width="200"/>
-![LCD](uploads/4f58dde93eac36a19e8dc585b2a485ee/LCD.PNG)
+![BlackLCD-good](uploads/95e3d213c044c472579ad3ec06b8a1a6/BlackLCD-good.PNG)
 <img src="uploads/af109cddb231e7df0297d692b1e3a96b/BlueLCD.jpg" alt="Blue LCD" width="300"/>  
 
 ### Controller loom connection
@@ -44,8 +44,10 @@ The buzzer is the first giveaway, plus the lack of a main relay.
 The controller will also just be a basic pot and switches.
 <img src="uploads/6223395aceecf806fb5fa7fe0bd50b46/NOTbluewire.PNG" alt="Not blue wire" width="350"/>
 <img src="uploads/e29a446518cb83a78133dd21a18ab0b5/IncompatibleHeater.PNG" alt="Not blue wire" width="350"/>  
+![BlueDigitLCDECU](uploads/4f09ea6e698833017391cdd62cf19957/BlueDigitLCDECU.jpg)
 ### Incompatible Controller
-This sort of controller has the right plug, but wrong protocol - it cannot be replaced with an Afterburner.!<img src="uploads/958c2e12ffc45e82c51c1057ff46b8f2/Incompatible.jpg" alt="Wrong protocol controller" width="350"/>  
+This sort of controller has the right plug, but wrong protocol - it cannot be replaced with an Afterburner.!<img src="uploads/958c2e12ffc45e82c51c1057ff46b8f2/Incompatible.jpg" alt="Wrong protocol controller" width="350"/> ![BlackLCD-BAD2](uploads/8a785473f44af2026a3364b81569652c/BlackLCD-BAD2.png) 
+![Belief](uploads/b430d03936cd9df5748099e00caa7764/Belief.jpg)
 
 ## Software design
 
