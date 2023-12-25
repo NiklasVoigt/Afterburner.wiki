@@ -14,11 +14,15 @@ The voltage regulator should be a LF33, not LM1117
 
 The silk screen overlay has the labels for R4 & R5 transposed. The 470R should be nearest the switch.
 
-## Gerber & NC drill design files
+## Gerber & NC drill design files (2 PCB's)
 [BTCheater.zip](uploads/1390e8b392675d0606f3917f847d874c/BTCheater.zip)
 
 The first green PCBs were produced by Seed Studio Fusion, 10 10x10cm boards for $4.90 USD, 2 fit into this area so 20 boards all up for 5USD, a steal.  
 I can wholeheartedly recommend their services, very good quality, and most importantly, very reasonable shipping rates.
+
+## Gerber & NC drill design files (1 PCB)
+[BTCheater_single.zip](uploads/1390e8b392675d0606f3917f847d874c/BTCheater_single.zip)
+for e.g. JLCPCB, costs about 6$ for 5pcs incl. shipping
 
 ## Production PCB considerations
 
