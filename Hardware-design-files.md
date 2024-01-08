@@ -1,6 +1,6 @@
 ## Schematic & Bill of Materials
 
-[DieselHeater.pdf](uploads/fdae5fae2f96549175ded789e84dc991/DieselHeater.pdf)
+OLD Bill of Materials: [DieselHeater.pdf](uploads/fdae5fae2f96549175ded789e84dc991/DieselHeater.pdf)
 
 ### NOTE:
 The schematic shows an I2C EEPROM.  
@@ -13,6 +13,8 @@ The Driver IC should be a 74HCT1G126, not the LVC variant as shown, it must be H
 The voltage regulator should be a LF33, not LM1117
 
 The silk screen overlay has the labels for R4 & R5 transposed. The 470R should be nearest the switch.
+
+NEW Bill of Materials: [AfterburnerMk1BoM.pdf](uploads/fdae5fae2f96549175ded789e84dc991/AfterburnerMk1BoM.pdf)
 
 ## Gerber & NC drill design files (2 PCB's)
 [BTCheater.zip](uploads/1390e8b392675d0606f3917f847d874c/BTCheater.zip)
